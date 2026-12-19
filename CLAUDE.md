@@ -10,7 +10,8 @@ the V1 homepage plus title, icon tags and the two role links to `BASE_URL`. Rebu
 (`BASE_URL`, top of the script).
 
 ## Icons (`icons/`)
-`make-icons.py` (needs Pillow, numpy, scipy) draws them with V1's `dark_tile()` (`V1/MasterDashboard/Brand/rebuild-runner.py`); icon URLs carry a content hash.
+`make-icons.py` (needs Pillow, only for `icon-192.png`) COPIES V1's supplied Phurtix Charcoal Lime icon files
+(`V1/MasterDashboard/Brand/charcoal-lime/`) byte for byte and downsizes the 512 icon to 192; icon URLs carry a content hash.
 The build refuses to run if `apple-touch-icon.png` differs from V1's icon: then re-run `make-icons.py`.
 **Never rename or move `icons/apple-touch-icon.png`:** V1's tab icon is that file's Pages URL (`BRAND_ICON_URL`, Utils.gs), so pushing a new one
 changes V1's icon too, with no Apps Script release.

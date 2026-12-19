@@ -27,7 +27,7 @@ const out = W.run('doGet({ parameter: {} })');
 const testUrl = W.run('ScriptApp.getService().getUrl()');
 let html = out.getContent();
 
-// Icons: real files (icons/, made by make-icons.py from the same brand drawing) — iOS ignores a data: URL home-screen
+// Icons: real files (icons/, made by make-icons.py from V1's Charcoal Lime logo files) — iOS ignores a data: URL home-screen
 // icon and Android reads its icons from the manifest. icons/apple-touch-icon.png is ALSO the V1 app's own tab icon:
 // doGet's setFaviconUrl(BRAND_ICON_URL) points here. So it must be byte-identical to V1's "touch", and V1 must point here.
 const PAGES_URL = 'https://sahilchopra03.github.io/FitnessDashboard-redirect/';
